@@ -1,5 +1,4 @@
 [![Latest release](https://img.shields.io/github/v/release/DanielR1c/PaxxMaker-Connect?label=Release)](https://github.com/DanielR1c/PaxxMaker-Connect/releases/latest)
-[![Latest pre-release](https://img.shields.io/github/v/release/DanielR1c/PaxxMaker-Connect?include_prereleases&label=Pre-release)](https://github.com/DanielR1c/PaxxMaker-Connect/releases)
 [![Platform](https://img.shields.io/badge/Platform-macOS%2013%2B%20%7C%20Windows%2010%2B%20%7C%20Linux-blue)](#requirements)
 
 # PaxxMaker-Connect
